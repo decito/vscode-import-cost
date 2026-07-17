@@ -48,7 +48,7 @@
     "compile": "esbuild-dev src/build.ts"
   },
   "devDependencies": {
-    "@hyrious/configs": "^0.1.4",
+    "@hyrious/configs": "^0.1.6",
     "@hyrious/esbuild-dev": "^0.10.13",
     "@hyrious/esbuild-plugin-external": "^0.1.4",
     "@hyrious/import-cost": "^0.1.6",
