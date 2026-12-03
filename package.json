@@ -54,7 +54,7 @@
     "@hyrious/import-cost": "^0.1.6",
     "@types/node": "^24.5.2",
     "@types/vscode": "^1.99.0",
-    "@vscode/test-electron": "^2.5.2",
+    "@vscode/test-electron": "^3.0.0",
     "esbuild": "^0.25.10",
     "filesize": "^11.0.12",
     "typescript": "^5.9.2"
